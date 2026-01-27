@@ -13,4 +13,5 @@
       - ripgrep
       - fzf
       - zsh
+      - tree
     state: present

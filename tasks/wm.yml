@@ -8,6 +8,5 @@
       - feh
       - redshift
       - xclip
-      - ueberzug
       - i3-gaps
     state: present
