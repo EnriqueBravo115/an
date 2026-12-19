@@ -1,6 +1,0 @@
-- name: clone doom
-  ansible.builtin.git:
-    repo: https://github.com/doomemacs/doomemacs
-    dest: "{{ ansible_env.HOME }}/.config/emacs"
-    depth: 1
-    update: no
