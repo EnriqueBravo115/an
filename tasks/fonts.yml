@@ -3,6 +3,7 @@
   pacman:
     name:
       - ttf-iosevka-nerd
+      - ttf-agave-nerd
       - noto-fonts-emoji
       - adobe-source-han-sans-cn-fonts
     state: present
