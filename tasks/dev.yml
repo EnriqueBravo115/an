@@ -2,7 +2,7 @@
   become: true
   pacman:
     name:
-      - kitty
+      - ghostty
       - nodejs
       - npm
       - neovim

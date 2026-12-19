@@ -2,16 +2,13 @@
   become: true
   pacman:
     name:
-      - maim
       - tmux
       - atool
-      - keepass
-      - unzip
-      - zip
       - zathura
       - zathura-pdf-poppler
       - zathura-cb
       - rlwrap
       - luarocks
-      - xdotool
+      - yazi
+      - rmpc
     state: present

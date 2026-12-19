@@ -6,4 +6,5 @@
       - pavucontrol
       - ffmpegthumbnailer
       - mediainfo
+      - cava
     state: present

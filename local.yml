@@ -13,5 +13,6 @@
     - import_tasks: tasks/cli.yml
     - import_tasks: tasks/apps.yml
     - import_tasks: tasks/zsh-setup.yml
+    - import_tasks: tasks/doom.yml
     - import_tasks: tasks/sdkman.yml
     - import_tasks: tasks/clj.yml

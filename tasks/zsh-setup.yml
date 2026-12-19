@@ -1,6 +1,7 @@
 - name: actual user
   ansible.builtin.command: whoami
   register: current_user
+  changed_when: false
 
 - name: install ohmyzsh
   ansible.builtin.shell: |
@@ -8,5 +9,6 @@
     sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
   args:
     executable: /bin/bash
+    creates: "/home/{{ current_user.stdout }}/.oh-my-zsh"
   environment:
     HOME: "/home/{{ current_user.stdout }}"

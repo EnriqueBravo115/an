@@ -2,9 +2,7 @@
   become: true
   pacman:
     name:
-      - xorg-xrandr
-      - xorg-server
-      - xorg-xinit
+      - xorg-xwayland
       - man
       - unzip
       - zip

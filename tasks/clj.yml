@@ -8,4 +8,5 @@
   ansible.builtin.command: /tmp/clojure-install.sh
   become: true
   args:
+    chdir: /tmp
     creates: /usr/local/bin/clojure

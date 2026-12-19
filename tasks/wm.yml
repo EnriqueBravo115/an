@@ -2,11 +2,22 @@
   become: true
   pacman:
     name:
-      - dmenu
-      - lxappearance
-      - picom
-      - feh
-      - redshift
-      - xclip
-      - i3-gaps
+      - hyprland
+      - hyprsunset
+      - hyprpolkitagent
+      - xdg-desktop-portal-hyprland
+      - qt5-wayland
+      - qt6-wayland
+      - waybar
+      - wofi
+      - mako
+      - swww
+      - wl-clipboard
+      - wtype
+      - grim
+      - slurp
+      - brightnessctl
+      - playerctl
+      - nwg-look
     state: present
+# waypaper (AUR) e intellij se instalan aparte con yay/paru
