@@ -11,13 +11,15 @@
       - waybar
       - wofi
       - mako
-      - swww
+      - awww
       - wl-clipboard
       - wtype
       - grim
       - slurp
       - brightnessctl
+      - swayosd
       - playerctl
       - nwg-look
+      - ly
     state: present
 # waypaper (AUR) e intellij se instalan aparte con yay/paru

@@ -7,4 +7,6 @@
       - ffmpegthumbnailer
       - mediainfo
       - cava
+      - imv
+      - obs-studio
     state: present

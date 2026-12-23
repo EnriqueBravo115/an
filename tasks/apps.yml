@@ -10,4 +10,5 @@
       - ncmpcpp
       - mpd
       - mpc
+      - spotify-launcher
     state: present
